@@ -1,7 +1,7 @@
 {
   "protocol": "melt-vtj/1",
   "package": "@melt-js/comps-vue3-datav",
-  "version": "2026.12.8-2",
+  "version": "2026.12.9-1",
   "library": "MeltCompsVue3Datav",
   "assetsLibrary": "MeltCompsVue3DatavMaterial",
   "components": [
@@ -42,9 +42,11 @@
     "DvScrollRankingBoard",
     "DvWaterLevelPond",
     "DvButton",
-    "DvLoading"
+    "DvLoading",
+    "DvMap25D",
+    "DvRegionSelect"
   ],
-  "material": "4d14f951a3bbe47e/material.js",
-  "hel": "4d14f951a3bbe47e/hel.js",
-  "umd": "4d14f951a3bbe47e/umd.js"
+  "material": "921d77a97f8445c7/material.js",
+  "hel": "921d77a97f8445c7/hel.js",
+  "umd": "921d77a97f8445c7/umd.js"
 }
